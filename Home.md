@@ -1,6 +1,6 @@
 
 
-501 好文采，坏文采。（17分钟）github：Linkding，零丁
+501 好文采，坏文采。1，2（34分钟）github：Linkding，零丁
 
 502 辞格演绎。（24分钟）github用户名：Linkding，零丁
 
