@@ -1,11 +1,1 @@
-
-
-501 好文采，坏文采。1，2（34分钟）github：Linkding，零丁
-
-502 辞格演绎。（24分钟）github用户名：Linkding，零丁
-
-503 时空变形 上1（18分钟）github用户名：ShuangFarmer，农人
-
-503 时空变形 上2（15分钟） github用户名：xiaojingli ，李晓静。
-
-504 时空变形 下 （28分钟） github用户名：ziwuniao,子午鸟。
+缘起：开智的卡片啥都好。唯一还不够智能的，是不方便直接检索——毕竟是视频。
